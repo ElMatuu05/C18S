@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Petshop</title>
+  </head>
+  <body>
+    <!-- CABECERA -->
+    <header>
+      <div class="top-promo-bar">
+        <p class="promo-texto">Grandes ofertas en comederos</p>
+        <nav class="language-switcher">
+          <ul>
+            <li>Español</li>
+            <li>$ARG</li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-bar">
+        <div class="header-left">
+          <img class="header-icon" src="./img/Cat.svg" alt="" />
+          <span class="brand">Front <b>Cat&Dog</b></span>
+          <img class="header-icon" src="./img/Dog.svg" alt="" />
+        </div>
+
+        <!-- Botón hamburguesa dentro de la barra naranja -->
+        <div class="hamburger-btn" id="hamburguesa">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <nav class="main-menu" id="menu">
+          <ul>
+            <li><a href="">Categorias</a></li>
+            <li><a href="">Pets</a></li>
+            <li><a href="">Nosotros</a></li>
+            <li><a href="">Contactanos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HERO -->
+      <section class="hero-section">
+        <img src="./img/ImagenInicial.png" alt="" />
+
+        <div class="hero-content">
+          <div class="hero-title">
+            <h1>¡Es un placer tenerte aqui!</h1>
+          </div>
+          <p>¡Comederos en descuento!</p>
+          <a href="" class="hero-btn">COMEDEROS</a>
+        </div>
+      </section>
+
+      <!-- DESTACADOS -->
+      <section class="featured-section">
+        <img src="img/patita.png" alt="Imagen de la patita" />
+        <h2>Productos Destacados</h2>
+
+        <nav class="filters">
+          <ul>
+            <li><a href="">Comederos</a></li>
+            <li><a href="">Accesorios</a></li>
+            <li><a href="">Comida</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <!-- PRODUCTOS -->
+      <section class="products-grid">
+        <div class="product-card">
+          <img src="img/churrasquito.png" alt="Imgen churrasquito" />
+          <p>Juguete churrasquito</p>
+          <p>$150</p>
+        </div>
+
+        <div class="product-card">
+          <img src="img/comedero.png" alt="Imagen de comedero" />
+          <p>Comedero para perro</p>
+          <p>$250</p>
+        </div>
+
+        <div class="product-card">
+          <img src="img/Huesito.png" alt="Imagen de huesito" />
+          <p>Juguete huesito</p>
+          <p>$650</p>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section class="contact-section">
+        <h2>Contactanos</h2>
+        <form action="">
+          <input type="text" placeholder="Nombre y Apellido" />
+          <input type="email" placeholder="Ingresa tu correo electronico" />
+          <input type="text" placeholder="Telefono" />
+
+          <div class="button-group">
+            <button class="btn-reset">Resetear</button>
+            <button class="btn-submit">Enviar</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- SUSCRIPCIÓN -->
+      <section class="subscription-section">
+        <div class="content-wrapper">
+          <div class="text-block">
+            <img src="./img/enviar-correo 1.svg" alt="" />
+            <span>Suscribete para mas novedades</span>
+          </div>
+
+          <div class="subscribe-box">
+            <input type="text" placeholder="Ingresa tu correo electronico" />
+            <button class="btn-suscribir">Suscribirme</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-info">
+          <div class="info-item">
+            <img src="./img/Icono.svg" alt="" />
+            <div>
+              <h3>Localidad</h3>
+              <p>Calle - Provincia</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <img src="./img/Icono (1).svg" alt="" />
+            <div>
+              <h3>Telefono</h3>
+              <p>Numero de telefono</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <img src="./img/Icono (2).svg" alt="" />
+            <div>
+              <h3>Correo electronico</h3>
+              <p>Direccion de correo</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-logo">
+          <img src="./img/Cat.svg" alt="" />
+          <span>Front <span class="amarillo">Cat&Dog</span></span>
+          <img src="./img/Dog.svg" alt="" />
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>Todos los derechos reservado Front End</p>
+      </div>
+    </footer>
+    <script>
+      const boton = document.getElementById("hamburguesa");
+      const menu = document.getElementById("menu");
+
+      boton.addEventListener("click", () => {
+        menu.classList.toggle("activo");
+      });
+    </script>
+  </body>
+</html>
